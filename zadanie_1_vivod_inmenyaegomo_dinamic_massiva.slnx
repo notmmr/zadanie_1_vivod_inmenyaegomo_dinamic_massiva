@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zadanie_1_vivod_inmenyaegomo_dinamic_massiva/zadanie_1_vivod_inmenyaegomo_dinamic_massiva.vcxproj" />
+</Solution>
